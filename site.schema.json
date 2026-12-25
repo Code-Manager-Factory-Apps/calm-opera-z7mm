@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "theme": {
+    "primary": "#e3ba76",
+    "accent": "#e3ba76",
+    "surface": "#1c2021",
+    "text": "#f4eddd"
+  },
+  "meta": {
+    "title": "Four Stories · Interactive Fiction",
+    "description": "Four original interactive novels. Choose a path, carry its consequences, and return to the library whenever you like."
+  },
+  "hero": {
+    "headline": "A life can turn\non a single choice.",
+    "subheadline": "Four original interactive novels. Step into another century, another frontier, a mercenary war, or the long dark between stars.",
+    "cta_label": "Choose your story",
+    "cta_href": "#books",
+    "image": ""
+  },
+  "sections": [
+    {
+      "id": "books",
+      "type": "story-library",
+      "heading": "Choose a story",
+      "items": [
+        {
+          "id": "powder",
+          "name": "The Powder Officer",
+          "price": "",
+          "description": "A commission, a kingdom at war, and the quiet arithmetic of honour. Lead your regiment across fourteen chapters from rough garrison drills and river crossings toward the smoke-dark walls of a besieged city.",
+          "image": "./art/powder.svg"
+        },
+        {
+          "id": "dust",
+          "name": "Red Dust Rising",
+          "price": "",
+          "description": "Survey a desert frontier where every line on the map has a claimant. Across fourteen chapters, bargain with a sheikh, read your syndicate employers, and decide what the new wells will mean.",
+          "image": "./art/dust.svg"
+        },
+        {
+          "id": "watch",
+          "name": "The Long Watch",
+          "price": "",
+          "description": "A patrol ship catches a distress call beyond the settled lanes. Across fifteen chapters in the cold dark, weigh tactics, diplomacy, and grit when the signal is a trap yet the people behind it may still be worth saving.",
+          "image": "./art/watch.svg"
+        },
+        {
+          "id": "captain",
+          "name": "The Captain's Ledger",
+          "price": "",
+          "description": "Inherit a bankrupt mercenary company between two warring dukes. Across seventeen chapters of river tolls, sieges, and mutinies, balance coin, steel, and payroll before the Grey Lanterns break.",
+          "image": "./art/captain.svg"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "note": "Four original interactive novels · Read at your own pace"
+  }
+}
