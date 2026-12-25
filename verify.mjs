@@ -11,6 +11,7 @@ const EXPECTED_RUNTIME_FILES = [
   './dust.html',
   './watch.html',
   './captain.html',
+  './march.html',
   './style.css',
   './reader.css',
   './main.js',
@@ -21,10 +22,12 @@ const EXPECTED_RUNTIME_FILES = [
   './art/dust.svg',
   './art/watch.svg',
   './art/captain.svg',
+  './art/march.svg',
   './stories/powder.js',
   './stories/dust.js',
   './stories/watch.js',
   './stories/captain.js',
+  './stories/march.js',
 ];
 
 const EXPECTED_BOOKS = [
@@ -51,6 +54,13 @@ const EXPECTED_BOOKS = [
     title: "The Captain's Ledger",
     stats: ['Treasury', 'Company', 'Renown', 'Supply'],
     minChapters: 12,
+  },
+  {
+    id: 'march',
+    title: 'The March of Kings',
+    stats: ['Treasury', 'Vassals', 'Army', 'Renown'],
+    initial: { Treasury: 220, Vassals: 35, Army: 180, Renown: 25 },
+    minChapters: 14,
   },
 ];
 
@@ -160,6 +170,8 @@ function verifyRoutesAndAssets() {
     { file: 'powder.html', expectedGame: 'powder' },
     { file: 'dust.html', expectedGame: 'dust' },
     { file: 'watch.html', expectedGame: 'watch' },
+    { file: 'captain.html', expectedGame: 'captain' },
+    { file: 'march.html', expectedGame: 'march' },
   ];
 
   for (const { file, expectedGame } of htmlPages) {
@@ -321,7 +333,7 @@ async function verifyBook(spec) {
   }
   for (const statName of spec.stats) {
     const expectedMap = { Health: 90, Treasury: 380, Company: 240, Supply: 35 };
-    const expectedVal = expectedMap[statName] ?? 30;
+    const expectedVal = spec.initial?.[statName] ?? expectedMap[statName] ?? 30;
     if (book.initial?.[statName] !== expectedVal) {
       fail(`${spec.id}: initial.${statName} expected ${expectedVal}, got ${book.initial?.[statName]}`);
     }

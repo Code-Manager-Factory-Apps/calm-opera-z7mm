@@ -3,15 +3,17 @@ import powder from './stories/powder.js';
 import dust from './stories/dust.js';
 import watch from './stories/watch.js';
 import captain from './stories/captain.js';
+import march from './stories/march.js';
 import { load } from './engine.js';
 
-const books = { powder, dust, watch, captain };
-const routes = { powder: './powder.html', dust: './dust.html', watch: './watch.html', captain: './captain.html' };
+const books = { powder, dust, watch, captain, march };
+const routes = { powder: './powder.html', dust: './dust.html', watch: './watch.html', captain: './captain.html', march: './march.html' };
 const artAlt = {
   powder: 'An engraved landscape of a powder-age army on campaign',
   dust: 'An engraved desert oil frontier beneath a wide sky',
   watch: 'An engraved patrol ship crossing a field of distant stars',
-  captain: 'An engraved standard, ledger, and pikes of a mercenary company'
+  captain: 'An engraved standard, ledger, and pikes of a mercenary company',
+  march: 'An engraved winter keep, spears, and crown on a northern frontier ridge'
 };
 
 function node(tag, className, text) {
@@ -56,7 +58,8 @@ function makeCard(item, index) {
     powder: 'The Eastern Campaign · 1793',
     dust: 'The oil frontier · 1920s',
     watch: 'The Outer Reach · Far future',
-    captain: 'The Border Duchies · Free Company'
+    captain: 'The Border Duchies · Free Company',
+    march: 'The Northern March · Greywatch'
   }[item.id]);
   visual.append(era);
 
@@ -93,14 +96,14 @@ async function renderLibrary(root) {
   cta.append(node('span', 'cta-arrow', '↓'));
   const aside = node('div', 'hero-index');
   aside.setAttribute('aria-hidden', 'true');
-  aside.append(node('span', 'hero-index-number', '04'), node('span', 'hero-index-line'), node('span', 'hero-index-label', 'Stories'));
+  aside.append(node('span', 'hero-index-number', '05'), node('span', 'hero-index-line'), node('span', 'hero-index-label', 'Stories'));
   intro.append(eyebrow, title, sub, cta, aside);
 
   const shelf = node('section', 'library-section');
   shelf.id = section.id;
   shelf.setAttribute('aria-labelledby', 'books-heading');
   const sectionHead = node('div', 'section-heading');
-  sectionHead.append(node('p', 'eyebrow', 'The collection'), node('h2', '', section.heading), node('span', 'section-count', '01 — 04'));
+  sectionHead.append(node('p', 'eyebrow', 'The collection'), node('h2', '', section.heading), node('span', 'section-count', '01 — 05'));
   const grid = node('div', 'book-grid');
   section.items.forEach((item, index) => grid.append(makeCard(item, index)));
   shelf.append(sectionHead, grid);
@@ -108,13 +111,13 @@ async function renderLibrary(root) {
   const notes = node('section', 'library-notes');
   notes.setAttribute('aria-labelledby', 'notes-heading');
   const notesHead = node('div', 'section-heading');
-  notesHead.append(node('p', 'eyebrow', 'Reader’s guide'), node('h2', '', 'How these novels work'), node('span', 'section-count', '4 VOLUMES'));
+  notesHead.append(node('p', 'eyebrow', 'Reader’s guide'), node('h2', '', 'How these novels work'), node('span', 'section-count', '5 VOLUMES'));
   const notesHeading = notesHead.querySelector('h2');
   if (notesHeading) notesHeading.id = 'notes-heading';
   const notesGrid = node('div', 'notes-grid');
   [
     ['Consequence & Check', 'Every decision shifts your standing, coin, crew, or supply—and later chapters test what you built. Pass a check to seize an advantage; fail it and live with the fallout.'],
-    ['Four Distinct Eras', 'Command an eighteenth-century powder regiment, survey a 1920s desert oil frontier, steer a deep-space patrol cutter, or balance a mercenary company’s payroll between two rival dukes.'],
+    ['Five Distinct Eras', 'Command an eighteenth-century powder regiment, survey a 1920s desert oil frontier, steer a deep-space patrol cutter, lead a mercenary company, or hold a northern frontier lordship.'],
     ['Multiple Endings', 'Each novel runs fourteen to seventeen chapters and closes in four distinct endings shaped by both your final tallies and the alliances or betrayals you signed along the way.'],
     ['Saved in Your Browser', 'Progress is stored locally on your device chapter by chapter, so you can leave mid-campaign, return to the library, and resume any volume whenever you have a quiet hour.'],
   ].forEach(([heading, copy]) => {

@@ -7,12 +7,12 @@
     "text": "#f4eddd"
   },
   "meta": {
-    "title": "Four Stories · Interactive Fiction",
-    "description": "Four original interactive novels. Choose a path, carry its consequences, and return to the library whenever you like."
+    "title": "Five Stories · Interactive Fiction",
+    "description": "Five original interactive novels. Choose a path, carry its consequences, and return to the library whenever you like."
   },
   "hero": {
     "headline": "A life can turn\non a single choice.",
-    "subheadline": "Four original interactive novels. Step into another century, another frontier, a mercenary war, or the long dark between stars.",
+    "subheadline": "Five original interactive novels. Step into another century, another frontier, a mercenary war, a northern lordship, or the long dark between stars.",
     "cta_label": "Choose your story",
     "cta_href": "#books",
     "image": ""
@@ -50,11 +50,18 @@
           "price": "",
           "description": "Inherit a bankrupt mercenary company between two warring dukes. Across seventeen chapters of river tolls, sieges, and mutinies, balance coin, steel, and payroll before the Grey Lanterns break.",
           "image": "./art/captain.svg"
+        },
+        {
+          "id": "march",
+          "name": "The March of Kings",
+          "price": "",
+          "description": "Inherit the cold frontier lordship of Greywatch on your father's death. Across fifteen chapters of restless bannermen, betrothals, winter sieges, and royal judgement, hold the march or lose everything.",
+          "image": "./art/march.svg"
         }
       ]
     }
   ],
   "footer": {
-    "note": "Four original interactive novels · Read at your own pace"
+    "note": "Five original interactive novels · Read at your own pace"
   }
 }

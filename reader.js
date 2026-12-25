@@ -5,6 +5,7 @@ const STAT_ORDER = {
   dust: ['Negotiation', 'Engineering', 'Nerve', 'Standing'],
   watch: ['Tactics', 'Diplomacy', 'Grit', 'Rank'],
   captain: ['Treasury', 'Company', 'Renown', 'Supply'],
+  march: ['Treasury', 'Vassals', 'Army', 'Renown'],
 };
 
 function appendFormatted(parent, source) {
