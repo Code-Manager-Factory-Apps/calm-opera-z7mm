@@ -7,12 +7,12 @@
     "text": "#f4eddd"
   },
   "meta": {
-    "title": "Six Stories · Interactive Fiction",
-    "description": "Six original interactive stories. Choose a path, carry its consequences, and return to the library whenever you like."
+    "title": "Seven Stories · Interactive Fiction",
+    "description": "Seven original interactive stories. Choose a path, carry its consequences, and return to the library whenever you like."
   },
   "hero": {
     "headline": "A life can turn\non a single choice.",
-    "subheadline": "Six original interactive stories. Step into another century, a desert frontier, a mercenary war, a northern lordship, a merchant republic, or the long dark between stars.",
+    "subheadline": "Seven original interactive stories. Cross an inland sea of salt, govern a merchant republic, lead a company, or step into another century, frontier, or the long dark between stars.",
     "cta_label": "Choose your story",
     "cta_href": "#books",
     "image": ""
@@ -21,7 +21,7 @@
     {
       "id": "books",
       "type": "story-library",
-      "heading": "Choose a story",
+      "heading": "Seven Stories",
       "items": [
         {
           "id": "powder",
@@ -64,11 +64,18 @@
           "price": "",
           "description": "Swipe left or right to govern the lagoon republic of Valmare across a fifteen-year term. Balance Treasury, Council, People, Fleet, and Faith as oaths, grudges, and delayed reckonings return to collect.",
           "image": "./art/doge.svg"
+        },
+        {
+          "id": "drysea",
+          "name": "The Dry Sea",
+          "price": "",
+          "description": "In 1887, guide a Silk Road caravan across the exposed bed of a vanished inland sea. Trace an engraved route, spend water by the day, and decide what to do with a letter addressed to a harbour no map remembers.",
+          "image": "./art/drysea.svg"
         }
       ]
     }
   ],
   "footer": {
-    "note": "Six original interactive stories · Read at your own pace"
+    "note": "Seven original interactive stories · Read at your own pace"
   }
 }

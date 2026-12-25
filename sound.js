@@ -140,6 +140,19 @@ export function playQuill() {
   playNoise(0.07, 3100, 2.5, 0.05, 0.08, 1700);
 }
 
+export function playWater() {
+  playNoise(0.24, 520, 0.8, 0.055, 0, 260);
+}
+
+export function playWind() {
+  playNoise(0.42, 680, 0.45, 0.035, 0, 180);
+}
+
+export function playOmen() {
+  playTone(659.25, 0.42, 'sine', 0.035, 0, 523.25);
+  playTone(987.77, 0.34, 'triangle', 0.022, 0.12, 783.99);
+}
+
 export function playSuccess() {
   playTone(392, 0.18, 'triangle', 0.06, 0);
   playTone(493.88, 0.18, 'triangle', 0.06, 0.09);
