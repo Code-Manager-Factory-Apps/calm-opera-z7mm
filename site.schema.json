@@ -7,12 +7,12 @@
     "text": "#f4eddd"
   },
   "meta": {
-    "title": "Seven Stories · Interactive Fiction",
-    "description": "Seven original interactive stories. Choose a path, carry its consequences, and return to the library whenever you like."
+    "title": "Eight Stories · Interactive Fiction",
+    "description": "Eight original interactive stories. Choose a path, carry its consequences, and return to the library whenever you like."
   },
   "hero": {
     "headline": "A life can turn\non a single choice.",
-    "subheadline": "Seven original interactive stories. Cross an inland sea of salt, govern a merchant republic, lead a company, or step into another century, frontier, or the long dark between stars.",
+    "subheadline": "Eight original interactive stories. Rise from recruit to centurion on the Danube frontier, cross an inland sea of salt, govern a merchant republic, or step into another century or starfield.",
     "cta_label": "Choose your story",
     "cta_href": "#books",
     "image": ""
@@ -21,7 +21,7 @@
     {
       "id": "books",
       "type": "story-library",
-      "heading": "Seven Stories",
+      "heading": "Eight Stories",
       "items": [
         {
           "id": "powder",
@@ -71,11 +71,18 @@
           "price": "",
           "description": "In 1887, guide a Silk Road caravan across the exposed bed of a vanished inland sea. Trace an engraved route, spend water by the day, and decide what to do with a letter addressed to a harbour no map remembers.",
           "image": "./art/drysea.svg"
+        },
+        {
+          "id": "eagle",
+          "name": "The Golden Eagle",
+          "price": "",
+          "description": "Rise from shivering recruit to Primus Pilus on the frozen Ister frontier. Across eighteen chapters of river ambushes, mutinies, sieges, and Palatine intrigue, carry the Eagle of Legio XIII Vindex.",
+          "image": "./art/eagle.svg"
         }
       ]
     }
   ],
   "footer": {
-    "note": "Seven original interactive stories · Read at your own pace"
+    "note": "Eight original interactive stories · Read at your own pace"
   }
 }

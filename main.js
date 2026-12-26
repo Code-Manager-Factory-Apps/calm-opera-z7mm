@@ -7,7 +7,7 @@ import march from './stories/march.js';
 import { load } from './engine.js';
 
 const books = { powder, dust, watch, captain, march };
-const routes = { powder: './powder.html', dust: './dust.html', watch: './watch.html', captain: './captain.html', march: './march.html', doge: './doge.html', drysea: './drysea.html' };
+const routes = { powder: './powder.html', dust: './dust.html', watch: './watch.html', captain: './captain.html', march: './march.html', doge: './doge.html', drysea: './drysea.html', eagle: './eagle.html' };
 const artAlt = {
   powder: 'An engraved landscape of a powder-age army on campaign',
   dust: 'An engraved desert oil frontier beneath a wide sky',
@@ -15,7 +15,8 @@ const artAlt = {
   captain: 'An engraved standard, ledger, and pikes of a mercenary company',
   march: 'An engraved winter keep, spears, and crown on a northern frontier ridge',
   doge: 'An engraved lagoon republic of domes, canals, galleys, and a council ledger',
-  drysea: 'An engraved dry seabed, caravan camel, salt pan, and distant ruins'
+  drysea: 'An engraved dry seabed, caravan camel, salt pan, and distant ruins',
+  eagle: 'An engraved Roman legionary golden eagle standard above frontier ramparts'
 };
 
 function node(tag, className, text) {
@@ -43,6 +44,20 @@ function progressFor(id) {
       if ((st.turn || 0) > 0 || st.phase === 'result') {
         const yr = Math.floor((st.turn || 0) / 3) + 1;
         return { label: 'Resume', detail: `Resume · Year ${yr}` };
+      }
+      return { label: 'Begin', detail: 'Begin this story' };
+    } catch {
+      return { label: 'Begin', detail: 'Begin this story' };
+    }
+  }
+  if (id === 'eagle') {
+    try {
+      const raw = localStorage.getItem('eagle-golden-v1');
+      if (!raw) return { label: 'Begin', detail: 'Begin this story' };
+      const st = JSON.parse(raw);
+      if (st.phase === 'end') return { label: 'Read again', detail: 'Story complete · play again' };
+      if ((st.i || 0) > 0 || st.phase === 'result') {
+        return { label: 'Resume', detail: `Resume · Chapter ${(st.i || 0) + 1}` };
       }
       return { label: 'Begin', detail: 'Begin this story' };
     } catch {
@@ -86,7 +101,8 @@ function makeCard(item, index) {
     captain: 'The Border Duchies · Free Company',
     march: 'The Northern March · Greywatch',
     doge: 'The Lagoon Republic · Valmare',
-    drysea: 'The Vanished Sea · 1887'
+    drysea: 'The Vanished Sea · 1887',
+    eagle: 'The Ister Frontier · Legio XIII Vindex'
   }[item.id]);
   visual.append(era);
 
@@ -123,14 +139,14 @@ async function renderLibrary(root) {
   cta.append(node('span', 'cta-arrow', '↓'));
   const aside = node('div', 'hero-index');
   aside.setAttribute('aria-hidden', 'true');
-  aside.append(node('span', 'hero-index-number', '07'), node('span', 'hero-index-line'), node('span', 'hero-index-label', 'Stories'));
+  aside.append(node('span', 'hero-index-number', '08'), node('span', 'hero-index-line'), node('span', 'hero-index-label', 'Stories'));
   intro.append(eyebrow, title, sub, cta, aside);
 
   const shelf = node('section', 'library-section');
   shelf.id = section.id;
   shelf.setAttribute('aria-labelledby', 'books-heading');
   const sectionHead = node('div', 'section-heading');
-  sectionHead.append(node('p', 'eyebrow', 'The collection'), node('h2', '', section.heading), node('span', 'section-count', '01 — 07'));
+  sectionHead.append(node('p', 'eyebrow', 'The collection'), node('h2', '', section.heading), node('span', 'section-count', '01 — 08'));
   const grid = node('div', 'book-grid');
   section.items.forEach((item, index) => grid.append(makeCard(item, index)));
   shelf.append(sectionHead, grid);
@@ -138,13 +154,13 @@ async function renderLibrary(root) {
   const notes = node('section', 'library-notes');
   notes.setAttribute('aria-labelledby', 'notes-heading');
   const notesHead = node('div', 'section-heading');
-  notesHead.append(node('p', 'eyebrow', 'Reader’s guide'), node('h2', '', 'How these stories work'), node('span', 'section-count', '7 VOLUMES'));
+  notesHead.append(node('p', 'eyebrow', 'Reader’s guide'), node('h2', '', 'How these stories work'), node('span', 'section-count', '8 VOLUMES'));
   const notesHeading = notesHead.querySelector('h2');
   if (notesHeading) notesHeading.id = 'notes-heading';
   const notesGrid = node('div', 'notes-grid');
   [
     ['Consequence & Check', 'Every decision shifts your standing, coin, crew, or supply—and later chapters or sessions test what you built. Pass a check to seize an advantage; fail it and live with the fallout.'],
-    ['Seven Distinct Journeys', 'Lead a powder regiment, survey a desert frontier, steer a starship, command a mercenary company, hold a northern lordship, govern a merchant republic, or guide a caravan across a vanished sea.'],
+    ['Eight Distinct Journeys', 'Lead a powder regiment, survey a desert frontier, steer a starship, command a mercenary company, hold a northern lordship, govern a merchant republic, guide a caravan across a vanished sea, or rise from recruit to centurion on the Danube frontier.'],
     ['Map & Swipe', 'The Dry Sea pairs a hand-drawn route map with swipe-left and swipe-right scene cards. Each road leg costs days of water, and the Chronicle keeps promises that may return later.'],
     ['Multiple Endings', 'Each volume branches toward distinct endings shaped by both your final tallies and the oaths, grudges, alliances, or betrayals recorded along the way.'],
     ['Saved in Your Browser', 'Progress is stored locally on your device chapter by chapter, so you can leave mid-campaign, return to the library, and resume any volume whenever you have a quiet hour.'],

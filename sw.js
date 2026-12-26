@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'novels-static-';
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 
 const PRECACHE_URLS = [
@@ -12,15 +12,18 @@ const PRECACHE_URLS = [
   './march.html',
   './doge.html',
   './drysea.html',
+  './eagle.html',
   './style.css',
   './reader.css',
   './doge.css',
   './drysea.css',
+  './eagle.css',
   './main.js',
   './reader.js',
   './engine.js',
   './doge.js',
   './drysea.js',
+  './eagle.js',
   './sound.js',
   './site.schema.json',
   './art/powder.svg',
@@ -30,12 +33,14 @@ const PRECACHE_URLS = [
   './art/march.svg',
   './art/doge.svg',
   './art/drysea.svg',
+  './art/eagle.svg',
   './stories/powder.js',
   './stories/dust.js',
   './stories/watch.js',
   './stories/captain.js',
   './stories/march.js',
   './stories/doge.js',
+  './stories/eagle.js',
 ];
 
 const SCOPE_PATH = new URL('./', self.location).pathname;

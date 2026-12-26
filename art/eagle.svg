@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky-eagle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191310"/>
+      <stop offset="45%" stop-color="#2e1e18"/>
+      <stop offset="82%" stop-color="#613322"/>
+      <stop offset="100%" stop-color="#a86534"/>
+    </linearGradient>
+    <radialGradient id="sun-eagle" cx="50%" cy="40%" r="42%">
+      <stop offset="0%" stop-color="#f5dfb0" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#d8a648" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#7a2f1e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#191310" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridge-eagle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241713"/>
+      <stop offset="100%" stop-color="#120c0a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sky-eagle)"/>
+  <rect width="800" height="500" fill="url(#sun-eagle)"/>
+
+  <!-- Sun disc -->
+  <circle cx="400" cy="195" r="46" fill="#f3dcb0" opacity="0.86"/>
+  <circle cx="400" cy="195" r="64" fill="none" stroke="#d8a648" stroke-opacity="0.34" stroke-width="1.2"/>
+
+  <!-- Engraved sky hatch lines -->
+  <g stroke="#f4eddd" stroke-opacity="0.1" stroke-width="1">
+    <line x1="56" y1="92" x2="270" y2="92"/>
+    <line x1="520" y1="112" x2="740" y2="112"/>
+    <line x1="90" y1="138" x2="225" y2="138"/>
+    <line x1="585" y1="154" x2="715" y2="154"/>
+  </g>
+
+  <!-- Distant Carpathian / Danube ridges -->
+  <path d="M0 340 L120 296 L235 322 L355 278 L465 310 L595 274 L710 308 L800 288 L800 500 L0 500 Z" fill="#211512" opacity="0.85"/>
+  <path d="M0 380 L160 356 L300 374 L440 348 L600 368 L800 346 L800 500 L0 500 Z" fill="url(#ridge-eagle)"/>
+
+  <!-- Legionary palisade & marching spears silhouette -->
+  <g fill="#120c0a" stroke="#d8a648" stroke-opacity="0.28" stroke-width="1">
+    <path d="M40 430 L40 365 M64 430 L64 362 M88 430 L88 368 M112 430 L112 360 M136 430 L136 366"/>
+    <path d="M664 430 L664 365 M688 430 L688 360 M712 430 L712 366 M736 430 L736 362 M760 430 L760 368"/>
+  </g>
+  <rect x="0" y="422" width="800" height="78" fill="#100b09"/>
+
+  <!-- Central Golden Eagle Standard (Aquila) -->
+  <g transform="translate(400 245)">
+    <!-- Staff -->
+    <line x1="0" y1="-90" x2="0" y2="185" stroke="#d8a648" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-22" y1="-62" x2="22" y2="-62" stroke="#d8a648" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Phalerae medallions on staff -->
+    <circle cx="0" cy="-22" r="10" fill="#241713" stroke="#d8a648" stroke-width="2.2"/>
+    <circle cx="0" cy="12" r="10" fill="#241713" stroke="#d8a648" stroke-width="2.2"/>
+    <circle cx="0" cy="46" r="10" fill="#241713" stroke="#d8a648" stroke-width="2.2"/>
+    <!-- Laurel wreath -->
+    <circle cx="0" cy="-98" r="26" fill="none" stroke="#d8a648" stroke-width="2.2" stroke-dasharray="5 3"/>
+    <!-- Eagle wings -->
+    <path d="M-4 -96 C-28 -134, -74 -138, -96 -110 C-70 -106, -46 -94, -18 -76 Z" fill="#d8a648" stroke="#f5dfb0" stroke-width="1.2"/>
+    <path d="M4 -96 C28 -134, 74 -138, 96 -110 C70 -106, 46 -94, 18 -76 Z" fill="#d8a648" stroke="#f5dfb0" stroke-width="1.2"/>
+    <!-- Eagle body & head -->
+    <path d="M-12 -88 L0 -122 L12 -88 L8 -66 L-8 -66 Z" fill="#e6bc65" stroke="#f5dfb0" stroke-width="1.2"/>
+    <path d="M0 -122 L12 -128 L6 -116 Z" fill="#f5dfb0"/>
+    <!-- Thunderbolt in talons -->
+    <path d="M-26 -64 L26 -64" stroke="#f5dfb0" stroke-width="2"/>
+  </g>
+</svg>
